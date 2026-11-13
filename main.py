@@ -71,3 +71,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Amélioration : les recherches ignorent les majuscules et minuscules.
