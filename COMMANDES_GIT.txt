@@ -1,0 +1,40 @@
+COMMANDES GIT À EXÉCUTER DANS LE TERMINAL VS CODE
+
+1) Se placer dans le dossier Gestion_Taches puis initialiser Git :
+git init
+git status
+
+2) Premier commit : programme initial
+git add main.py
+git commit -m "Ajouter le programme initial"
+
+3) Deuxième commit : documentation
+git add README.md
+git commit -m "Documenter le projet"
+
+4) Troisième commit : amélioration du programme
+# Après avoir vérifié/testé main.py, vous pouvez enregistrer la recherche :
+git add main.py
+git commit -m "Ajouter la recherche de taches"
+
+5) Vérifier l'historique et préparer la branche principale
+git log
+git branch -M main
+
+6) Sur GitHub, créer un dépôt VIDE nommé par exemple Gestion_Taches.
+# Remplacer COMPTE par votre nom de compte GitHub :
+git remote add origin https://github.com/COMPTE/Gestion_Taches.git
+git remote -v
+git push -u origin main
+
+7) Faire une modification réelle après le premier push
+# Exemple : ajouter une ligne de commentaire ou améliorer un message dans main.py,
+# enregistrer le fichier, puis :
+git add main.py
+git commit -m "Ameliorer les messages du programme"
+git push
+
+À RETENIR :
+- Ne pas refaire git init si le dépôt est déjà initialisé.
+- Ne pas exécuter la commande remote add origin une deuxième fois si origin existe déjà.
+- Les commits et pushes doivent être réellement effectués sur votre ordinateur et votre compte.
