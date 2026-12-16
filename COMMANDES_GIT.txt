@@ -1,5 +1,11 @@
 COMMANDES GIT À EXÉCUTER DANS LE TERMINAL VS CODE
 
+IDENTITÉ GIT : configurez votre vraie adresse e-mail GitHub avant de créer vos prochains commits :
+git config user.name "Hsan Bendoudou"
+git config user.email "VOTRE_ADRESSE_EMAIL_GITHUB"
+
+COMMANDES GIT À EXÉCUTER DANS LE TERMINAL VS CODE
+
 1) Se placer dans le dossier Gestion_Taches puis initialiser Git :
 git init
 git status
@@ -22,8 +28,8 @@ git log
 git branch -M main
 
 6) Sur GitHub, créer un dépôt VIDE nommé par exemple Gestion_Taches.
-# Remplacer COMPTE par votre nom de compte GitHub :
-git remote add origin https://github.com/COMPTE/Gestion_Taches.git
+# Créer d'abord un dépôt GitHub vide nommé Gestion_Taches sur le compte hsanbendoudou23 :
+git remote add origin https://github.com/hsanbendoudou23/Gestion_Taches.git
 git remote -v
 git push -u origin main
 

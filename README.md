@@ -21,3 +21,6 @@ Application simple en Python permettant de gérer des tâches quotidiennes depui
 
 ## Remarque
 Les tâches sont conservées uniquement en mémoire pendant l'exécution. Elles sont supprimées lorsque le programme se ferme. Aucune base de données n'est utilisée dans cette première partie.
+
+## Réalisation
+Projet réalisé individuellement par Hsan Bendoudou (GitHub : `hsanbendoudou23`).
