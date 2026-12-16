@@ -43,11 +43,34 @@ def rechercher_tache():
             print(f"{numero}. {titre}")
 
 
+def modifier_tache():
+    if len(taches) == 0:
+        print("Aucune tache a modifier.")
+        return
+
+    afficher_taches()
+    saisie = input("Numero de la tache a modifier : ").strip()
+
+    if not saisie.isdigit() or int(saisie) < 1 or int(saisie) > len(taches):
+        print("Erreur : numero de tache inexistant.")
+        return
+
+    numero = int(saisie)
+    nouveau_titre = input("Nouveau titre : ").strip()
+
+    if nouveau_titre == "":
+        print("Erreur : le titre ne peut pas etre vide.")
+    else:
+        taches[numero - 1] = nouveau_titre
+        print("Tache modifiee avec succes.")
+
+
 def afficher_menu():
     print("\n=== GESTION DES TACHES ===")
     print("1. Ajouter une tache")
     print("2. Afficher les taches")
     print("3. Rechercher une tache")
+    print("4. Modifier une tache")
     print("0. Quitter")
 
 
@@ -62,11 +85,13 @@ def main():
             afficher_taches()
         elif choix == "3":
             rechercher_tache()
+        elif choix == "4":
+            modifier_tache()
         elif choix == "0":
             print("Au revoir !")
             break
         else:
-            print("Option invalide. Veuillez choisir 1, 2, 3 ou 0.")
+            print("Option invalide. Veuillez choisir 1, 2, 3, 4 ou 0.")
 
 
 if __name__ == "__main__":
