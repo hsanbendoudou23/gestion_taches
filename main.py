@@ -1,6 +1,8 @@
+# Application Python de gestion des taches
+# Projet - Outils collaboratifs avec Git / GitHub
+
 taches = []
 etats = []
-
 
 def ajouter_tache():
     titre = input("Titre de la tache : ").strip()
@@ -31,7 +33,6 @@ def rechercher_tache():
         return
 
     resultats = []
-
     for numero, titre in enumerate(taches, start=1):
         if mot_cle.lower() in titre.lower():
             resultats.append((numero, titre))
