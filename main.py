@@ -67,6 +67,7 @@ def modifier_tache():
     print("Tache modifiee avec succes.")
 
 
+
 def supprimer_tache():
     if len(taches) == 0:
         print("Aucune tache disponible.")
@@ -82,9 +83,15 @@ def supprimer_tache():
     numero = int(saisie)
     titre = taches[numero - 1]
 
-    confirmation = input(
-        f"Voulez-vous supprimer la tache '{titre}' ? (o/n) : "
-    ).strip().lower()
+    while True:
+        confirmation = input(
+            f"Voulez-vous supprimer la tache '{titre}' ? (o/n) : "
+        ).strip().lower()
+
+        if confirmation in ("o", "n"):
+            break
+
+        print("Reponse invalide. Entrez o ou n.")
 
     if confirmation == "o":
         taches.pop(numero - 1)
@@ -92,7 +99,6 @@ def supprimer_tache():
         print("Tache supprimee avec succes.")
     else:
         print("Suppression annulee.")
-
 
 def terminer_tache():
     if len(taches) == 0:
